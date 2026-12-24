@@ -1,3 +1,5 @@
+[![Support me on Ko-fi](https://storage.ko-fi.com/cdn/kofi3.png?v=3)](https://ko-fi.com/F4R628CDZE)
+
 # homebrew-bonzitechnology
 
 Homebrew tap for [Bonzi Technology](https://github.com/bonzitechnology) tools.
